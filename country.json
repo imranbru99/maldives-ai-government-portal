@@ -1,0 +1,566 @@
+{
+  "name": "Maldives",
+  "slug": "maldives",
+  "iso2": "MV",
+  "accent": "#D21034",
+  "capital": "Malé",
+  "officialName": "Republic of Maldives",
+  "tagline": "Malé ministry desks for Aasandha, schools, and the atolls",
+  "population": "≈520,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Dhivehi",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Aasandha steps written for the Ministry of Health",
+    "Fisheries papers kept at Fisheries and Ocean Resources",
+    "Atoll and island routing for Malé, Addu, and Kulhudhuffushi"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "homeland-security",
+    "fisheries",
+    "tourism"
+  ],
+  "nationalFocus": "Sending Aasandha, school, and identity-card files to the Malé ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Atoll",
+      "Island",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "Malé",
+        "districts": [
+          {
+            "name": "Malé",
+            "areas": [
+              "Henveiru",
+              "Galolhu",
+              "Maafannu"
+            ]
+          },
+          {
+            "name": "Hulhumalé",
+            "areas": [
+              "Phase 1",
+              "Phase 2",
+              "Harbour"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Addu",
+        "districts": [
+          {
+            "name": "Hithadhoo",
+            "areas": [
+              "Hithadhoo",
+              "Maradhoo",
+              "Feydhoo"
+            ]
+          },
+          {
+            "name": "Gan",
+            "areas": [
+              "Gan",
+              "Airport",
+              "Villingili"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haa Alif",
+        "districts": [
+          {
+            "name": "Dhidhdhoo",
+            "areas": [
+              "Dhidhdhoo",
+              "Filladhoo",
+              "Maarandhoo"
+            ]
+          },
+          {
+            "name": "Hoarafushi",
+            "areas": [
+              "Hoarafushi",
+              "Ihavandhoo",
+              "Baarah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kaafu",
+        "districts": [
+          {
+            "name": "Maafushi",
+            "areas": [
+              "Maafushi",
+              "Guraidhoo",
+              "Gulhi"
+            ]
+          },
+          {
+            "name": "Thulusdhoo",
+            "areas": [
+              "Thulusdhoo",
+              "Himmafushi",
+              "Huraa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Laamu",
+        "districts": [
+          {
+            "name": "Fonadhoo",
+            "areas": [
+              "Fonadhoo",
+              "Gan",
+              "Maandhoo"
+            ]
+          },
+          {
+            "name": "Isdhoo",
+            "areas": [
+              "Isdhoo",
+              "Kalaidhoo",
+              "Dhanbidhoo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gaafu Alif",
+        "districts": [
+          {
+            "name": "Villingili",
+            "areas": [
+              "Villingili",
+              "Dhaandhoo",
+              "Kolamaafushi"
+            ]
+          },
+          {
+            "name": "Nilandhoo",
+            "areas": [
+              "Nilandhoo",
+              "Dhevvadhoo",
+              "Gemanafushi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The elected president is head of state and head of government and appoints the cabinet.",
+  "executive": "President Mohamed Muizzu is head of state and head of government. Verified 2 December 2026.",
+  "repoDescription": "Maldives citizen desk for President Mohamed Muizzu's cabinet, the Ministry of Health, and the Aasandha health scheme.",
+  "sources": [
+    "https://www.presidency.gov.mv/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_the_Maldives"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs Indira Gandhi Memorial Hospital and the atoll health centers, and Aasandha pays covered care.",
+      "services": [
+        {
+          "name": "Aasandha coverage check",
+          "description": "A resident checks what Aasandha covers for a treatment Residents of Maldives file this with Ministry of Health."
+        },
+        {
+          "name": "Atoll health center visit",
+          "description": "A patient attends the island health center Residents of Maldives file this with Ministry of Health."
+        },
+        {
+          "name": "Referral to Malé",
+          "description": "An atoll center refers a patient to a Malé hospital Residents of Maldives file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Aasandha coverage check when the applicant lives outside the main city",
+        "A Atoll health center visit file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Referral to Malé after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Aasandha coverage check packet, matching the civil identity record.",
+        "Scan Atoll health center visit supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Aasandha coverage check",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks what Aasandha covers for a treatment Residents of Maldives file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Aasandha coverage check form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Aasandha coverage check at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs government schools across the atolls Residents of Maldives use Ministry of Education for this work.",
+      "services": [
+        {
+          "name": "Government school place",
+          "description": "Parents seek a place in a government school Residents of Maldives file this with Ministry of Education."
+        },
+        {
+          "name": "O-level result",
+          "description": "A candidate requests an O-level result Residents of Maldives file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer between islands",
+          "description": "A pupil moving islands asks for a transfer Residents of Maldives file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Government school place when the applicant lives outside the main city",
+        "A O-level result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer between islands after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Government school place packet, matching the civil identity record.",
+        "Scan O-level result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Government school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a government school Residents of Maldives file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Government school place form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Government school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance collects taxes and pays the public service Residents of Maldives use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Taxpayer registration",
+          "description": "A business registers with the tax authority Residents of Maldives file this with Ministry of Finance."
+        },
+        {
+          "name": "GST return",
+          "description": "A registrant files the GST return Residents of Maldives file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "A contractor requests a tax clearance Residents of Maldives file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Taxpayer registration when the applicant lives outside the main city",
+        "A GST return file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax clearance after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Taxpayer registration packet, matching the civil identity record.",
+        "Scan GST return supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Taxpayer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business registers with the tax authority Residents of Maldives file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Taxpayer registration form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Taxpayer registration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "homeland-security",
+      "name": "Ministry of Homeland Security",
+      "icon": "Shield",
+      "description": "Homeland Security issues the national identity card and handles policing Residents of Maldives use Ministry of Homeland Security for this work.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "Citizens apply for the national identity card Residents of Maldives file this with Ministry of Homeland Security."
+        },
+        {
+          "name": "Passport",
+          "description": "Citizens apply for a passport Residents of Maldives file this with Ministry of Homeland Security."
+        },
+        {
+          "name": "Police report",
+          "description": "A resident obtains a police report Residents of Maldives file this with Ministry of Homeland Security."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts National identity card when the applicant lives outside the main city",
+        "A Passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National identity card packet, matching the civil identity record.",
+        "Scan Passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the national identity card Residents of Maldives file this with Ministry of Homeland Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National identity card form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National identity card at Ministry of Homeland Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries and Ocean Resources",
+      "icon": "Fish",
+      "description": "Fisheries and Ocean Resources licenses fishers and manages the EEZ Residents of Maldives use Ministry of Fisheries and Ocean Resources for this work.",
+      "services": [
+        {
+          "name": "Fisher licence",
+          "description": "A fisher applies for a licence Residents of Maldives file this with Ministry of Fisheries and Ocean Resources."
+        },
+        {
+          "name": "Vessel registration",
+          "description": "An owner registers a fishing vessel Residents of Maldives file this with Ministry of Fisheries and Ocean Resources."
+        },
+        {
+          "name": "Bait-fishery query",
+          "description": "A skipper asks which bait-fishery rule applies Residents of Maldives file this with Ministry of Fisheries and Ocean Resources."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Fisher licence when the applicant lives outside the main city",
+        "A Vessel registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Bait-fishery query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Fisher licence packet, matching the civil identity record.",
+        "Scan Vessel registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Fisher licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A fisher applies for a licence Residents of Maldives file this with Ministry of Fisheries and Ocean Resources."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Fisher licence form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Fisher licence at Ministry of Fisheries and Ocean Resources and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Ministry of Tourism",
+      "icon": "Plane",
+      "description": "The Ministry of Tourism licenses resorts and guesthouses Residents of Maldives use Ministry of Tourism for this work.",
+      "services": [
+        {
+          "name": "Operating licence",
+          "description": "A guesthouse applies for an operating licence Residents of Maldives file this with Ministry of Tourism."
+        },
+        {
+          "name": "Resort lease query",
+          "description": "An operator asks about a resort lease condition Residents of Maldives file this with Ministry of Tourism."
+        },
+        {
+          "name": "Work-permit pointer for resort staff",
+          "description": "A resort asks which permit a foreign worker needs Residents of Maldives file this with Ministry of Tourism."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Operating licence when the applicant lives outside the main city",
+        "A Resort lease query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Work-permit pointer for resort staff after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Operating licence packet, matching the civil identity record.",
+        "Scan Resort lease query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Operating licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A guesthouse applies for an operating licence Residents of Maldives file this with Ministry of Tourism."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Operating licence form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Operating licence at Ministry of Tourism and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-family",
+      "name": "Ministry of Social and Family Development",
+      "icon": "HandHeart",
+      "description": "Social and Family Development runs social protection allowances Residents of Maldives use Ministry of Social and Family Development for this work.",
+      "services": [
+        {
+          "name": "Single parent allowance",
+          "description": "A caregiver applies for a single-parent allowance Residents of Maldives file this with Ministry of Social and Family Development."
+        },
+        {
+          "name": "Disability allowance",
+          "description": "A person applies for a disability allowance Residents of Maldives file this with Ministry of Social and Family Development."
+        },
+        {
+          "name": "Social housing query",
+          "description": "A household asks about a social housing list Residents of Maldives file this with Ministry of Social and Family Development."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Single parent allowance when the applicant lives outside the main city",
+        "A Disability allowance file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Social housing query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Single parent allowance packet, matching the civil identity record.",
+        "Scan Disability allowance supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Single parent allowance",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A caregiver applies for a single-parent allowance Residents of Maldives file this with Ministry of Social and Family Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Single parent allowance form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Single parent allowance at Ministry of Social and Family Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport and Civil Aviation",
+      "icon": "Ship",
+      "description": "Transport and Civil Aviation regulates ferries and domestic aviation between atolls.",
+      "services": [
+        {
+          "name": "Ferry licence",
+          "description": "An operator asks about a ferry licence Residents of Maldives file this with Ministry of Transport and Civil Aviation."
+        },
+        {
+          "name": "Domestic flight complaint",
+          "description": "A passenger complains about a domestic flight Residents of Maldives file this with Ministry of Transport and Civil Aviation."
+        },
+        {
+          "name": "Harbour use",
+          "description": "A boat owner asks about harbour use on an island Residents of Maldives file this with Ministry of Transport and Civil Aviation."
+        }
+      ],
+      "commonIssues": [
+        "In Maldives, which counter accepts Ferry licence when the applicant lives outside the main city",
+        "A Domestic flight complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Harbour use after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Ferry licence packet, matching the civil identity record.",
+        "Scan Domestic flight complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ferry licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An operator asks about a ferry licence Residents of Maldives file this with Ministry of Transport and Civil Aviation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Ferry licence form must match the identity document Maldives already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Ferry licence at Ministry of Transport and Civil Aviation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
